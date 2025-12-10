@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نموذج إصدار هوية وطنية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>الهوية وطنية</h2>
+
+    <!-- التبويبات -->
+    <div class="tabs">
+        <div class="tab active">اصدار هوية وطنية</div>
+        <div class="tab">طلب تجديد هوية</div>
+        <div class="tab">طلب هوية بدل مفقود</div>
+        <div class="tab">طلب هوية بدل تالفة</div>
+    </div>
+
+    <form>
+        <fieldset>
+            
+            <legend
+            ><h2>ثانيا : استلام البطاقة </h2>
+
+            </legend>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label> اسم المستلم/ة : </label>
+                    <input type="text">
+                </div>
+        
+                <div class="form-group">
+                    <label>رقم السجل المدني:</label>
+                    <input type="text" maxlength="10" class="national-id" data-error="id4-error">
+                    <small class="error-message" id="id4-error"></small>
+                    
+                </div>
+                <div class="form-group">
+                    <label>الاستلام من مكتب :</label>
+                    <input type="text">
+                </div>
+                
+            
+            </div>
+            
+
+          <h3>
+            ثالثا : اقرار صاحب الطلب , اقر بصحة كافة المعلومات الدونة اعلاه و المحة والتعليمات
+        </h3>
+    
+      <div class="grid">
+
+        <div class="form-group">
+            <label>  الاسم : </label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>التاريخ:</label>
+            <input type="date">
+        </div>
+        <div class="form-group">
+            <label>التوقيع:</label>
+        
+            <canvas class="signature-pad" width="300" height="100" style="border:2px solid #000; background:#fff;"></canvas>
+           
+        
+            <div style="margin-top:10px;">
+                <button type="button" class="clear-signature">مسح التوقيع</button>
+    
+            </div>
+        
+            <!-- خانة مخفية لحفظ التوقيع كصورة عند الإرسال -->
+            <input type="hidden" name="signature_data" class="signature-data">
+        </div>
+
+      </div>
+
+      <h3>
+        رابعا: التعريف على صاحب/ة اصدار جديد:
+    </h3>
+
+  <div class="grid">
+
+    <div class="form-group">
+        <label>  الاسم الرباعي: </label>
+        <input type="text">
+    </div>
+
+    <div class="form-group">
+        <label>رقم السجل المدني:</label>
+        <input type="text" maxlength="10" class="national-id" data-error="id5-error">
+       <small class="error-message" id="id5-error"></small>
+
+    </div>
+
+    
+
+    <div class="form-group">
+        <label> صلة القرابة:</label>
+        <input type="text">
+    </div>
+    <div class="form-group">
+        <label>التوقيع:</label>
+    
+        <canvas class="signature-pad" width="300" height="100" style="border:2px solid #000; background:#fff;"></canvas>
+    
+        <div style="margin-top:10px;">
+            <button type="button" class="clear-signature">مسح التوقيع</button>
+        </div>
+    
+        <!-- خانة مخفية لحفظ التوقيع كصورة عند الإرسال -->
+        <input type="hidden" name="signature_data" class="signature-data">
+    </div>
+
+  </div>
+
+
+
+            <!-- أزرار -->
+            <div class="buttons-container">
+                <button type="button" class="next">ارسال الطلب</button>
+                <!--<div class="bottom-buttons">
+                    <button type="button" class="back">&#8592;</button>
+                    <button type="reset" class="delete">&#128465;</button>
+                    <button type="button" class="edit">&#9998;</button>
+                </div>-->
+            </div>
+            
+
+        </fieldset>
+    </form>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
